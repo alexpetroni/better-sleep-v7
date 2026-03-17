@@ -1,0 +1,478 @@
+{
+	"meta": {
+		"title": "Sleep clarity",
+		"subtitle": "A focused sleep intake that helps you sort out what may actually be getting in the way of better nights.",
+		"eyebrow": "Sleep clarity map",
+		"microcopy": "This is here to help you think more clearly about the problem. It is not a diagnosis.",
+		"language": "Language",
+		"english": "English",
+		"romanian": "Romanian",
+		"formIntro": "Treat this like a calm first pass. You do not need to guess what you have. Just describe what your nights are actually like.",
+		"resultIntro": "Here is the pattern that stands out most, along with where I would start."
+	},
+	"ui": {
+		"startOver": "Start over",
+		"editAnswers": "Edit answers",
+		"answerTitle": "Your sleep picture",
+		"callout": "Biggest opportunity right now",
+		"mapTitle": "Sleep map",
+		"patternTitle": "Primary profile",
+		"secondaryPattern": "Secondary note",
+		"watchTitle": "Worth paying attention to",
+		"watchNone": "Nothing urgent stood out from this quick screen.",
+		"actionsTitle": "Where to start",
+		"sectionWhere": "Where you are right now",
+		"sectionLoop": "What's feeding the loop",
+		"sectionSuggest": "What I'd suggest, and the order matters",
+		"sectionHonest": "The honest version",
+		"major": "Major contributor",
+		"moderate": "Moderate factor",
+		"minor": "Minor factor",
+		"quiet": "Not loud right now",
+		"evidenceLabel": "I see"
+	},
+	"form": {
+		"steps": {
+			"pattern": {
+				"label": "Pattern",
+				"intro": "Start with what the night actually does. Mixed patterns are common."
+			},
+			"habits": {
+				"label": "Rhythm",
+				"intro": "Now look at the daytime and evening habits that either steady sleep or make it easier to lose."
+			},
+			"body": {
+				"label": "Body",
+				"intro": "These are the body-level clues that often get missed when sleep gets reduced to generic advice."
+			},
+			"mind": {
+				"label": "Load",
+				"intro": "Sleep depends on timing, but it also depends on whether your system can actually let go at night."
+			}
+		},
+		"groups": {
+			"schedule": {
+				"label": "Your current schedule",
+				"intro": "Use your best guess. Work days and freer days often tell you more than you expect."
+			},
+			"symptoms": {
+				"label": "Which statements fit your last 2 weeks?",
+				"intro": "Pick whatever really fits."
+			},
+			"details": {
+				"label": "How the night usually goes",
+				"intro": "These answers help separate delayed sleep, broken sleep, and sleep that happens but does not really restore you."
+			},
+			"detailsNight": {
+				"label": "How the night usually goes"
+			},
+			"evening": {
+				"label": "What tends to happen before bed?",
+				"intro": "This is not about being good or bad. It is about seeing the pattern clearly."
+			},
+			"room": {
+				"label": "What tends to interfere in the room itself?",
+				"intro": "Small things matter here: light, heat, movement, noise."
+			},
+			"anchors": {
+				"label": "How strong are your timing cues?",
+				"intro": "Sleep usually improves when your body gets a clearer sense of when the day starts and ends."
+			},
+			"morningLight": {
+				"label": "Morning light",
+				"intro": "First timing cue: how reliably your brain gets a real morning signal."
+			},
+			"scheduleRegularity": {
+				"label": "Schedule regularity",
+				"intro": "Second timing cue: whether your sleep and wake hours stay close enough for your body clock to trust them."
+			},
+			"dayImpact": {
+				"label": "What the next day pays for it",
+				"intro": "Use the 1 to 10 scale. 1 means you feel it but can still function fairly normally. 10 means the sleep problem is basically running the day.",
+				"min": "Barely affects the next day",
+				"max": "Runs the next day"
+			},
+			"biology": {
+				"label": "Biology that changes the read",
+				"intro": "Some sleep patterns mean different things depending on age, sex, hormones, and body context."
+			},
+			"signals": {
+				"label": "Which body signals show up at night?",
+				"intro": "Choose whatever is real for you, even if it seems unrelated."
+			},
+			"restless": {
+				"label": "About the leg discomfort",
+				"intro": "This one matters because it points to a specific clinical pattern."
+			},
+			"mindset": {
+				"label": "What tends to happen when the lights go out?",
+				"intro": "Night tends to show whether the mind, the body, or the bed itself has become loaded."
+			},
+			"context": {
+				"label": "How loaded does life feel right now?",
+				"intro": "This is just about understanding the background load you are carrying."
+			},
+			"stressLevel": {
+				"label": "How pressured life feels right now",
+				"intro": "Use the 1 to 10 scale. 1 means mostly steady. 10 means stretched thin or close to overload.",
+				"min": "Mostly at ease",
+				"max": "Close to overload"
+			},
+			"safetyCheck": {
+				"label": "How settled your system feels at night",
+				"intro": "This is not about danger in a dramatic sense. It is about whether your body feels like it can stand down."
+			},
+			"morningState": {
+				"label": "How mornings tend to feel",
+				"intro": "Think of the first few minutes after waking, before the day properly grabs you."
+			},
+			"lifeChanges": {
+				"label": "Did this begin around a life shift?",
+				"intro": "Not every sleep problem starts here, but timing matters. Big life changes often show up in sleep before they make sense anywhere else."
+			}
+		},
+		"questions": {
+			"bedtimeWork": "Bedtime on a typical work day",
+			"wakeWork": "Wake time on a typical work day",
+			"bedtimeFree": "Bedtime on a freer day",
+			"wakeFree": "Wake time on a freer day",
+			"symptoms": "Select all that apply",
+			"mainConcern": "If you had to choose one, which part feels most central?",
+			"duration": "How long has this been going on?",
+			"sleepOnset": "Once you are trying to sleep, how long does it usually take?",
+			"wakeCount": "How often does your sleep tend to break?",
+			"dayImpact": "How much is this affecting the next day?",
+			"ageRange": "Age range",
+			"sex": "Sex",
+			"reproductiveStage": "If relevant, where are you hormonally right now?",
+			"menopauseShift": "Did the sleep change around the menopausal transition itself?",
+			"bodyContext": "Which of these body-context clues fit?",
+			"eveningHabits": "Select the patterns that show up most often",
+			"roomFactors": "Select whatever regularly interferes",
+			"morningLight": "How much outdoor light do you get in the first hour after waking?",
+			"scheduleRegularity": "How regular are your sleep and wake times across the week?",
+			"bodySignals": "Select all that apply",
+			"restlessRelief": "If your legs feel restless, does moving help?",
+			"mindPatterns": "Select all that fit",
+			"stressLevel": "How intense does life feel right now?",
+			"lifeChanges": "Select whatever has been part of the background",
+			"safety": "At night, how safe and settled does your system feel?",
+			"morningState": "Before caffeine or urgency kicks in, how do you usually feel in the morning?",
+			"notes": "Anything else that feels important?",
+			"notesPlaceholder": "Optional: a detail that keeps repeating, or something you have already noticed about your nights"
+		},
+		"options": {
+			"symptoms": {
+				"cant_fall": {
+					"label": "I am tired but cannot switch off",
+					"description": "I lie there awake and the handoff into sleep feels clumsy or delayed."
+				},
+				"wake_night": {
+					"label": "I wake during the night and it breaks the flow",
+					"description": "I fall asleep, but the night does not stay stable."
+				},
+				"wake_early": {
+					"label": "I wake too early and the night is basically over",
+					"description": "I wake before I want to and cannot settle back in."
+				},
+				"unrefreshed": {
+					"label": "I sleep but do not feel restored",
+					"description": "Time in bed is happening, but the reset is weak."
+				},
+				"sleepy_day": {
+					"label": "I am too sleepy or foggy during the day",
+					"description": "The next day feels heavier than it should."
+				},
+				"schedule_shift": {
+					"label": "My sleep timing is all over the place",
+					"description": "My body clock and my life schedule do not seem to agree."
+				}
+			},
+			"mainConcern": {
+				"fall_asleep": { "label": "Falling asleep" },
+				"stay_asleep": { "label": "Staying asleep" },
+				"wake_early": { "label": "Waking too early" },
+				"not_restored": { "label": "Sleeping but not restoring" },
+				"timing": { "label": "Sleep timing feels off" },
+				"sleepy_day": { "label": "Daytime sleepiness" }
+			},
+			"duration": {
+				"weeks": { "label": "Just the last couple of weeks" },
+				"months": { "label": "A few months" },
+				"half_year": { "label": "Roughly six months to a year" },
+				"year_plus": { "label": "More than a year" }
+			},
+			"sleepOnset": {
+				"fast": { "label": "Usually under 15 minutes" },
+				"mid": { "label": "Usually 15 to 30 minutes" },
+				"long": { "label": "Usually 30 to 60 minutes" },
+				"very_long": { "label": "Usually more than an hour" }
+			},
+			"wakeCount": {
+				"rare": { "label": "It is mostly one clean stretch" },
+				"some": { "label": "Once or twice" },
+				"many": { "label": "Three or more times" },
+				"broken": { "label": "It just feels broken most nights" }
+			},
+			"ageRange": {
+				"under_30": { "label": "Under 30" },
+				"30_39": { "label": "30 to 39" },
+				"40_49": { "label": "40 to 49" },
+				"50_59": { "label": "50 to 59" },
+				"60_plus": { "label": "60 or older" }
+			},
+			"sex": {
+				"female": { "label": "Female" },
+				"male": { "label": "Male" },
+				"other": { "label": "Intersex or another variation" },
+				"prefer_not": { "label": "Prefer not to say" }
+			},
+			"reproductiveStage": {
+				"cycling": { "label": "Regular cycling years" },
+				"pregnant_postpartum": { "label": "Pregnant or postpartum" },
+				"peri_menopause": { "label": "Perimenopause or menopausal transition" },
+				"post_menopause": { "label": "Post-menopause" },
+				"not_sure": { "label": "Not sure" }
+			},
+			"menopauseShift": {
+				"clear": { "label": "Yes, the sleep change clearly arrived with cycle changes, hot flashes, or menopause" },
+				"possible": { "label": "Maybe, the timing overlaps but I am not fully sure" },
+				"unclear": { "label": "No clear connection" }
+			},
+			"bodyContext": {
+				"central_weight": { "label": "I carry a lot of weight around my middle or neck", "description": "This matters because it can change airway risk during sleep." },
+				"high_bp": { "label": "High blood pressure", "description": "Known hypertension or repeated high readings." },
+				"diabetes": { "label": "Prediabetes or diabetes", "description": "Blood sugar instability can shape the second half of the night." },
+				"thyroid": { "label": "Known thyroid issue", "description": "Low or high thyroid function can change sleep and energy patterns." },
+				"low_iron": { "label": "Low iron or ferritin history", "description": "Especially relevant if the legs feel restless at night." },
+				"none": { "label": "None of these stand out", "description": "No obvious body-context clue from this list.", "exclusive": true }
+			},
+			"eveningHabits": {
+				"phone": { "label": "Phone scrolling close to bed", "description": "Especially when it stretches later than I meant to." },
+				"work": { "label": "Laptop, work, or planning mode at night", "description": "My brain is still in output mode when I expect it to sleep." },
+				"stimulating": { "label": "Highly engaging content", "description": "News, reels, gaming, suspense, arguments, or emotionally activating content." },
+				"caffeine": { "label": "Caffeine after lunch", "description": "Coffee, tea, cola, matcha, energy drinks, or pre-workout." },
+				"alcohol": { "label": "Alcohol in the evening", "description": "It can help me get drowsy, but the second half of the night pays for it." },
+				"late_meal": { "label": "Late or heavy dinner", "description": "Food is still being processed when I get into bed." },
+				"nicotine": { "label": "Nicotine later in the day", "description": "Smoking, vaping, pouches, or other nicotine close to bed." },
+				"none": { "label": "None of these stand out", "description": "My evenings are usually fairly calm.", "exclusive": true }
+			},
+			"roomFactors": {
+				"light": { "label": "The room is not truly dark", "description": "Streetlight, LEDs, hallway light, or early dawn leaks in." },
+				"noise": { "label": "Noise gets into the night", "description": "Traffic, neighbors, dogs, pipes, or internal house noise." },
+				"temperature": { "label": "The room runs too hot or too cold", "description": "I notice heat, chill, or frequent cover flipping." },
+				"bed": { "label": "The bed itself is not helping", "description": "Mattress, pillow, stiffness, or discomfort." },
+				"partner": { "label": "A partner disrupts the night", "description": "Snoring, movement, alarms, or very different timing." },
+				"pets": { "label": "Pets wake me or keep me alert", "description": "Movement, noise, scratching, or attention during the night." },
+				"none": { "label": "The room itself seems okay", "description": "The issue feels bigger than the physical setup.", "exclusive": true }
+			},
+			"morningLight": {
+				"strong": { "label": "Most days I get real outdoor light quickly" },
+				"some": { "label": "Some days, but not consistently" },
+				"low": { "label": "Usually not much" }
+			},
+			"scheduleRegularity": {
+				"steady": { "label": "Fairly regular" },
+				"mixed": { "label": "It drifts by an hour or two" },
+				"chaotic": { "label": "It changes a lot through the week" }
+			},
+			"bodySignals": {
+				"snore": { "label": "Loud snoring", "description": "Enough that another person would notice it." },
+				"gasp": { "label": "Gasping, choking, or witnessed pauses", "description": "The airway seems to become part of the story." },
+				"drymouth": { "label": "Dry mouth or morning headache", "description": "Especially if it fades as the morning goes on." },
+				"reflux": { "label": "Burning, reflux, or heavy digestion", "description": "Lying down seems to make the chest, throat, or stomach worse." },
+				"pain": { "label": "Pain or physical discomfort", "description": "Back, neck, joints, jaw, cramps, or another body complaint wakes me." },
+				"legs": { "label": "Restless legs or an urge to move", "description": "Stillness in bed makes the legs feel unbearable or strange." },
+				"heat": { "label": "Night sweats or sudden heat surges", "description": "I wake hot, flushed, or drenched." },
+				"urinate": { "label": "I get up to urinate", "description": "Bathroom trips are part of the wake-up pattern." },
+				"surge": { "label": "I wake with hunger, shakiness, or a racing heart", "description": "It feels like my body hit an alarm in the night." },
+				"congestion": { "label": "Congestion or blocked nasal breathing", "description": "I feel stuffy, mouth-breathe, or struggle to get clear airflow." },
+				"dreams": { "label": "I physically act out dreams", "description": "Talking, shouting, kicking, or flailing during dreams." },
+				"none": { "label": "None of these really fit", "description": "I do not notice a strong body-level signal.", "exclusive": true }
+			},
+			"restlessRelief": {
+				"yes": { "label": "Yes, moving around noticeably helps" },
+				"sometimes": { "label": "A little, but not clearly" },
+				"no": { "label": "No, movement does not really change it" }
+			},
+			"mindPatterns": {
+				"racing": { "label": "My thoughts start racing", "description": "Planning, replaying, solving, anticipating." },
+				"replay": { "label": "I replay conversations or unresolved feelings", "description": "The day is technically over, but it is not mentally finished." },
+				"dread": { "label": "Bedtime has started to feel loaded", "description": "Part of me thinks, here we go again." },
+				"elsewhere": { "label": "I fall asleep more easily somewhere else", "description": "The couch, a hotel, or another bed often feels easier." },
+				"clock": { "label": "I check the clock and do the sleep math", "description": "I track how much time is left instead of drifting off." },
+				"body_alert": { "label": "My body stays braced", "description": "Jaw, chest, shoulders, gut, or breath still feel on guard." },
+				"avoidance": { "label": "I stay on my phone to avoid the moment of trying to sleep", "description": "The screen is partly a delay strategy." },
+				"none": { "label": "None of these feel central", "description": "The issue does not feel mainly mental or emotional.", "exclusive": true }
+			},
+			"safety": {
+				"safe": { "label": "Mostly settled and safe" },
+				"mixed": { "label": "Not fully settled" },
+				"guarded": { "label": "My system still feels on guard" }
+			},
+			"morningState": {
+				"clear": { "label": "Calm but simply under-rested" },
+				"wired": { "label": "Tired but already tense or wired" },
+				"foggy": { "label": "Foggy, heavy, and not really switched on" }
+			},
+			"lifeChanges": {
+				"grief_loss": { "label": "Loss or grief", "description": "A death, a deep rupture, or another major loss." },
+				"separation_divorce": { "label": "Separation or divorce", "description": "A recent breakup or a relationship under major strain." },
+				"caregiving": { "label": "Caregiving load", "description": "Looking after a child, parent, partner, or someone unwell." },
+				"burnout": { "label": "Burnout or prolonged overload", "description": "The system has felt overextended for a while." },
+				"job_or_money": { "label": "Job or financial strain", "description": "Job loss, instability, debt, or sustained money pressure." },
+				"retirement": { "label": "Recent retirement", "description": "The structure of the day changed more than expected." },
+				"move_instability": { "label": "Move or life instability", "description": "A relocation, temporary housing, or a period without much ground under you." },
+				"family_illness": { "label": "Illness in the family", "description": "Worry, monitoring, or emotional strain around someone else's health." },
+				"none": { "label": "None of these really fit", "description": "The sleep issue did not clearly begin around a life event.", "exclusive": true }
+			}
+		}
+	},
+	"results": {
+		"patterns": {
+			"onset": {
+				"title": "Trouble switching off",
+				"body": "The clearest pattern here is a night that struggles to decelerate. You sound tired enough, but the handoff from day mode into sleep mode stays rough."
+			},
+			"maintenance": {
+				"title": "Sleep that keeps breaking",
+				"body": "Your answers fit sleep that starts but does not stay stable. Something keeps pulling the brain and body back toward lighter sleep."
+			},
+			"early": {
+				"title": "Too-early waking",
+				"body": "Your night seems to end before your body has had enough. That usually means timing, stress chemistry, or another driver is pushing wakefulness in too early."
+			},
+			"unrefreshing": {
+				"title": "Sleep without enough restoration",
+				"body": "You may be spending time asleep, but the quality of that sleep is not landing. This often means the night is being fragmented or kept too light."
+			},
+			"rhythm": {
+				"title": "Rhythm mismatch",
+				"body": "The strongest signal is a timing problem. Your body clock and your actual life schedule are not pulling in the same direction, and that creates friction on both ends of the night."
+			}
+		},
+		"drivers": {
+			"rhythm": {
+				"title": "Rhythm",
+				"summary": "Your timing cues look muddy rather than crisp."
+			},
+			"environment": {
+				"title": "Environment",
+				"summary": "The room may be quietly pushing you toward lighter sleep."
+			},
+			"body": {
+				"title": "Body",
+				"summary": "Your body is giving concrete clues that this is not only a sleep-hygiene problem."
+			},
+			"nervous": {
+				"title": "Nervous system",
+				"summary": "Your system still looks too activated at night to fully let go."
+			}
+		},
+		"evidence": {
+			"screens": "late, stimulating screen time",
+			"caffeine": "caffeine hanging too close to the night",
+			"late_meal": "food or alcohol crowding bedtime",
+			"irregular": "an inconsistent sleep schedule",
+			"low_light": "weak morning light anchors",
+			"light_room": "light leaking into the room",
+			"noise_room": "noise breaking the quiet",
+			"temp_room": "temperature getting in the way",
+			"bed_room": "a bed setup that is not really restorative",
+			"partner_room": "a partner's movement or snoring",
+			"pets_room": "pets keeping part of the night active",
+			"breathing": "breathing-related red flags",
+			"reflux": "reflux or heavy digestion after lying down",
+			"pain": "pain or body discomfort",
+			"legs": "restless-leg-type discomfort",
+			"heat": "heat surges or night sweats",
+			"urinate": "bathroom trips breaking the night",
+			"surge": "nighttime hunger, shakiness, or adrenaline-like surges",
+			"congestion": "blocked nasal airflow",
+			"racing": "a mind that stays in motion",
+			"replay": "unfinished emotional processing",
+			"dread": "bedtime dread",
+			"elsewhere": "sleep feeling easier anywhere except your own bed",
+			"clock": "clock-checking and sleep math",
+			"body_alert": "a body that stays braced",
+			"avoidance": "using the phone to delay the attempt to sleep",
+			"safety": "a system that does not feel fully settled at night"
+		},
+		"actions": {
+			"sleep_study": {
+				"title": "Rule out breathing-related sleep disruption first",
+				"body": "Snoring, gasping, witnessed pauses, dry mouth, morning headaches, and heavy daytime sleepiness point toward an airway problem. If that is in the mix, no amount of perfect sleep hygiene will solve the root issue."
+			},
+			"wake_anchor": {
+				"title": "Stabilize the morning anchor",
+				"body": "Pick one wake time and protect it for two weeks, even after a rough night. Then get real outdoor light within the first hour. This is the cleanest way to give your circadian system a strong signal."
+			},
+			"screen_runway": {
+				"title": "Create a real runway before bed",
+				"body": "Give yourself 60 to 90 minutes with no work, no reels, and no highly activating content. The point is not discipline theater. The point is giving the brain time to stop hunting for stimulation."
+			},
+			"stimulus_control": {
+				"title": "Teach the bed to mean sleep again",
+				"body": "If you are sleepy on the couch but alert in bed, treat that as conditioning, not failure. Go to bed only when sleepiness is real, and if you stay wide awake for a while, get up, keep light low, do something dull, and return only when drowsiness comes back."
+			},
+			"room_reset": {
+				"title": "Make the room boring for the brain",
+				"body": "Darker, cooler, quieter, and less interrupted wins surprisingly often. Blackout curtains or a sleep mask, earplugs or steady background sound, cooler bedding, and reducing partner or pet disruption can change a night fast."
+			},
+			"early_dinner": {
+				"title": "Give your body a quieter second half of the night",
+				"body": "If reflux, heat, or adrenaline-like surges show up, move dinner earlier and lighter, and be careful with alcohol near bedtime. A lot of people fall asleep with it and then pay for it after midnight."
+			},
+			"pain_review": {
+				"title": "Address the mechanical wake-ups directly",
+				"body": "When pain, bathroom trips, or ongoing discomfort keep waking you, generic sleep tips usually disappoint. Those causes need direct troubleshooting: pain management, fluid timing, medication review, or a prostate or bladder discussion if that fits."
+			},
+			"restless_legs": {
+				"title": "Treat the leg restlessness as a real clinical clue",
+				"body": "An urge to move the legs at rest, especially if walking helps, is a recognizable pattern. It is often linked to iron status and deserves a proper workup rather than more self-discipline."
+			},
+			"safety_offload": {
+				"title": "Build a repeatable off-ramp for your nervous system",
+				"body": "If the body stays guarded at night, keep the wind-down physical and simple: dim light, slower breathing, unclenching the jaw and belly, and one repeatable cue that tells your system the day is finished."
+			},
+			"specialist": {
+				"title": "Get the unusual night behavior checked",
+				"body": "Physically acting out dreams is not something to brush aside. It is worth discussing with a sleep specialist or neurologist, even if other parts of the picture also improve."
+			}
+		},
+		"flags": {
+			"apnea": {
+				"title": "Breathing-related sleep disruption is on the table",
+				"description": "Your answers contain several classic clues for an airway problem during sleep."
+			},
+			"restless": {
+				"title": "The leg discomfort sounds clinically meaningful",
+				"description": "This pattern is common, treatable, and worth checking properly."
+			},
+			"parasomnia": {
+				"title": "Dream enactment deserves proper follow-up",
+				"description": "Talking, shouting, kicking, or flailing in dreams should not be waved away as just bad sleep."
+			}
+		},
+		"copy": {
+			"mixed": "A secondary thread is {pattern}.",
+			"durationImpact": "This has been going on {duration}, and the next-day spillover looks {impact}.",
+			"feeding": "The strongest pressures look like {driver1} and {driver2}. In plain terms, I see {evidence}. These factors tend to reinforce each other rather than act alone.",
+			"feedingSingle": "The strongest pressure looks like {driver1}. In plain terms, I see {evidence}.",
+			"bodyNote": "There are also enough body-level clues here that I would not reduce this to simple willpower or bedtime discipline.",
+			"suggestIntro": "I would not try to change everything at once. The order matters because sleep improves fastest when the biggest blocker gets handled first.",
+			"honestRhythm": "Circadian work is simple, but it is not instant. Morning light and a stable wake time often feel mechanical before they feel natural. Give that reset at least 10 to 14 days before judging it.",
+			"honestNervous": "If the bed has become a place where you try to force sleep, the reset can feel awkward at first. The first week can feel messy, not because it is wrong, but because you are breaking a learned loop.",
+			"honestEnvironment": "Environment changes are not glamorous, but they can be fast. If the room is part of the problem, a few plain fixes can improve sleep within nights.",
+			"honestBody": "Body-driven sleep disruption is frustrating because you can do many things right and still feel stuck. If the mechanism is physical, the body has to be met there.",
+			"honestMedical": "The most important step may be the least exciting one: get the right evaluation where the red flags point. That does not make your sleep story worse. It makes it more solvable.",
+			"honestLong": "Because this has been around for a while, think in terms of traction rather than overnight perfection. The win is not one perfect night. The win is a cleaner trend."
+		},
+		"impact": {
+			"low": "fairly mild",
+			"moderate": "meaningful",
+			"high": "strong"
+		},
+		"conjunction": "and"
+	}
+}

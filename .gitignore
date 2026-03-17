@@ -1,0 +1,6 @@
+.assets/
+node_modules/
+.svelte-kit/
+build/
+.vite/
+dist/

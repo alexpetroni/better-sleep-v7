@@ -1,0 +1,478 @@
+{
+	"meta": {
+		"title": "Claritate pentru somn",
+		"subtitle": "Un intake clar, gandit sa te ajute sa vezi ce ar putea sa-ti strice de fapt noptile.",
+		"eyebrow": "Harta claritatii pentru somn",
+		"microcopy": "Acest ecran este aici ca sa te ajute sa vezi mai limpede problema. Nu este un diagnostic.",
+		"language": "Limba",
+		"english": "Engleza",
+		"romanian": "Romana",
+		"formIntro": "Gandeste-te la asta ca la o prima trecere calma. Nu trebuie sa ghicesti ce ai. Doar descrie cum arata, in realitate, noptile tale.",
+		"resultIntro": "Aici este tiparul care iese cel mai clar in fata si locul din care as incepe."
+	},
+	"ui": {
+		"startOver": "Ia-o de la capat",
+		"editAnswers": "Modifica raspunsurile",
+		"answerTitle": "Imaginea somnului tau",
+		"callout": "Cea mai mare oportunitate acum",
+		"mapTitle": "Harta somnului",
+		"patternTitle": "Profil principal",
+		"secondaryPattern": "Nota secundara",
+		"watchTitle": "Merita urmarit",
+		"watchNone": "Nu a iesit in fata nimic urgent in aceasta trecere rapida.",
+		"actionsTitle": "De unde sa incepi",
+		"sectionWhere": "Unde esti acum",
+		"sectionLoop": "Ce hraneste bucla",
+		"sectionSuggest": "Ce as sugera, iar ordinea conteaza",
+		"sectionHonest": "Versiunea sincera",
+		"major": "Contribuitor major",
+		"moderate": "Factor moderat",
+		"minor": "Factor minor",
+		"quiet": "Nu pare dominant acum",
+		"evidenceLabel": "Vad"
+	},
+	"form": {
+		"steps": {
+			"pattern": {
+				"label": "Tipar",
+				"intro": "Incepe cu ce face, concret, noaptea. Tiparele amestecate sunt frecvente."
+			},
+			"habits": {
+				"label": "Ritm",
+				"intro": "Acum ne uitam la obiceiurile din zi si din seara care ori tin somnul mai stabil, ori il fac mai usor de pierdut."
+			},
+			"body": {
+				"label": "Corp",
+				"intro": "Aici sunt indiciile corporale pe care oamenii le rateaza des cand somnul este redus la sfaturi generale."
+			},
+			"mind": {
+				"label": "Incarcare",
+				"intro": "Somnul depinde de timing, dar si de faptul ca sistemul tau poate sa lase garda jos noaptea."
+			}
+		},
+		"groups": {
+			"schedule": {
+				"label": "Programul tau actual",
+				"intro": "Foloseste cea mai buna estimare. Zilele de lucru si cele mai libere spun adesea mai mult decat te astepti."
+			},
+			"symptoms": {
+				"label": "Ce afirmatii ti se potrivesc in ultimele 2 saptamani?",
+				"intro": "Alege tot ce se potriveste cu adevarat."
+			},
+			"details": {
+				"label": "Cum merge, de obicei, noaptea",
+				"intro": "Raspunsurile astea ajuta sa despartim adormirea grea, somnul care se rupe si somnul care exista, dar nu te reface cu adevarat."
+			},
+			"detailsNight": {
+				"label": "Cum merge, de obicei, noaptea"
+			},
+			"evening": {
+				"label": "Ce se intampla, de obicei, inainte de culcare?",
+				"intro": "Nu e despre a fi bun sau rau. E despre a vedea tiparul limpede."
+			},
+			"room": {
+				"label": "Ce interfereaza, de obicei, in camera?",
+				"intro": "Aici conteaza lucrurile mici: lumina, caldura, miscarea, zgomotul."
+			},
+			"anchors": {
+				"label": "Cat de puternice sunt ancorele tale de timing?",
+				"intro": "Somnul se imbunatateste adesea cand corpul intelege mai clar cand incepe si cand se termina ziua."
+			},
+			"morningLight": {
+				"label": "Lumina de dimineata",
+				"intro": "Primul reper de timing: cat de constant primeste creierul tau un semnal real de inceput de zi."
+			},
+			"scheduleRegularity": {
+				"label": "Regularitatea programului",
+				"intro": "Al doilea reper de timing: daca orele de somn si trezire raman suficient de apropiate incat corpul sa aiba incredere in ele."
+			},
+			"dayImpact": {
+				"label": "Cat plateste ziua urmatoare",
+				"intro": "Foloseste scala de la 1 la 10. 1 inseamna ca simti problema, dar ziua merge totusi destul de normal. 10 inseamna ca somnul prost iti conduce, practic, ziua.",
+				"min": "Afecteaza foarte putin ziua",
+				"max": "Conduce ziua urmatoare"
+			},
+			"biology": {
+				"label": "Biologia care schimba interpretarea",
+				"intro": "Unele tipare de somn inseamna altceva in functie de varsta, sex, hormoni si contextul corporal."
+			},
+			"signals": {
+				"label": "Ce semnale corporale apar noaptea?",
+				"intro": "Alege tot ce este real pentru tine, chiar daca pare fara legatura."
+			},
+			"restless": {
+				"label": "Despre disconfortul din picioare",
+				"intro": "Asta conteaza pentru ca poate indica un tipar clinic specific."
+			},
+			"mindset": {
+				"label": "Ce se intampla de obicei cand se sting luminile?",
+				"intro": "Noaptea arata adesea daca s-a incarcat mintea, corpul sau chiar patul in sine."
+			},
+			"context": {
+				"label": "Cat de incarcata se simte viata acum?",
+				"intro": "Aici vreau doar sa inteleg ce fond de presiune duci cu tine."
+			},
+			"stressLevel": {
+				"label": "Cat de apasatoare se simte viata acum",
+				"intro": "Foloseste scala de la 1 la 10. 1 inseamna destul de asezat. 10 inseamna intins la maximum sau aproape de supraincarcare.",
+				"min": "Mai degraba linistit",
+				"max": "Aproape de supraincarcare"
+			},
+			"safetyCheck": {
+				"label": "Cat de asezat se simte sistemul tau noaptea",
+				"intro": "Nu e vorba de pericol intr-un sens dramatic. E vorba daca organismul simte ca poate, in sfarsit, sa lase garda jos."
+			},
+			"morningState": {
+				"label": "Cum tind sa se simta diminetile",
+				"intro": "Gandeste-te la primele minute dupa trezire, inainte sa te prinda bine ziua."
+			},
+			"lifeChanges": {
+				"label": "A inceput asta in jurul unei schimbari de viata?",
+				"intro": "Nu orice problema de somn porneste aici, dar momentul conteaza. Schimbarile mari de viata apar adesea mai intai in somn."
+			}
+		},
+		"questions": {
+			"bedtimeWork": "Ora de culcare intr-o zi obisnuita de lucru",
+			"wakeWork": "Ora de trezire intr-o zi obisnuita de lucru",
+			"bedtimeFree": "Ora de culcare intr-o zi mai libera",
+			"wakeFree": "Ora de trezire intr-o zi mai libera",
+			"symptoms": "Selecteaza tot ce se aplica",
+			"mainConcern": "Daca ar fi sa alegi doar una, care parte pare cea mai centrala?",
+			"duration": "De cat timp se intampla asta?",
+			"sleepOnset": "Dupa ce incerci sa dormi, in cat timp adormi de obicei?",
+			"wakeCount": "Cat de des ti se rupe somnul?",
+			"dayImpact": "Cat de mult afecteaza ziua urmatoare?",
+			"ageRange": "Interval de varsta",
+			"sex": "Sex",
+			"reproductiveStage": "Daca este relevant, unde esti hormonal acum?",
+			"menopauseShift": "S-a schimbat somnul chiar in jurul tranzitiei spre menopauza?",
+			"bodyContext": "Care dintre aceste indicii corporale ti se potrivesc?",
+			"eveningHabits": "Selecteaza tiparele care apar cel mai des",
+			"roomFactors": "Selecteaza ce interfereaza in mod regulat",
+			"morningLight": "Cat de multa lumina naturala primesti afara in prima ora dupa trezire?",
+			"scheduleRegularity": "Cat de regulat este programul tau de somn si trezire peste saptamana?",
+			"bodySignals": "Selecteaza tot ce se aplica",
+			"restlessRelief": "Daca picioarele sunt nelinistite, miscarea ajuta?",
+			"mindPatterns": "Selecteaza tot ce se potriveste",
+			"stressLevel": "Cat de intensa se simte viata acum?",
+			"lifeChanges": "Selecteaza ce a facut parte din fundal",
+			"safety": "Noaptea, cat de in siguranta si asezat se simte sistemul tau?",
+			"morningState": "Inainte sa intervina cafeaua sau urgenta zilei, cum te simti de obicei dimineata?",
+			"notes": "Mai este ceva important?",
+			"notesPlaceholder": "Optional: un detaliu care se repeta sau ceva ce ai observat deja despre noptile tale"
+		},
+		"options": {
+			"symptoms": {
+				"cant_fall": {
+					"label": "Sunt obosit, dar nu ma pot opri",
+					"description": "Stau treaz in pat, iar trecerea spre somn se simte greoaie sau intarziata."
+				},
+				"wake_night": {
+					"label": "Ma trezesc in timpul noptii si mi se rupe fluxul",
+					"description": "Adorm, dar noaptea nu ramane stabila."
+				},
+				"wake_early": {
+					"label": "Ma trezesc prea devreme si noaptea e practic gata",
+					"description": "Ma trezesc inainte sa vreau si nu ma mai asez la loc."
+				},
+				"unrefreshed": {
+					"label": "Dorm, dar nu ma simt refacut",
+					"description": "Stau in pat, dorm, dar resetul este slab."
+				},
+				"sleepy_day": {
+					"label": "Ziua sunt prea somnoros sau prea incetosat",
+					"description": "Ziua urmatoare se simte mai grea decat ar trebui."
+				},
+				"schedule_shift": {
+					"label": "Programul meu de somn e peste tot",
+					"description": "Ceasul biologic si viata mea reala nu par sa fie de acord."
+				}
+			},
+			"mainConcern": {
+				"fall_asleep": { "label": "Adormirea" },
+				"stay_asleep": { "label": "Mentinerea somnului" },
+				"wake_early": { "label": "Trezirea prea devreme" },
+				"not_restored": { "label": "Dorm, dar nu ma refac" },
+				"timing": { "label": "Programul de somn pare dereglat" },
+				"sleepy_day": { "label": "Somnolenta din timpul zilei" }
+			},
+			"duration": {
+				"weeks": { "label": "Doar in ultimele doua saptamani" },
+				"months": { "label": "Cateva luni" },
+				"half_year": { "label": "Cam sase luni pana la un an" },
+				"year_plus": { "label": "Mai mult de un an" }
+			},
+			"sleepOnset": {
+				"fast": { "label": "De obicei sub 15 minute" },
+				"mid": { "label": "De obicei 15-30 de minute" },
+				"long": { "label": "De obicei 30-60 de minute" },
+				"very_long": { "label": "De obicei peste o ora" }
+			},
+			"wakeCount": {
+				"rare": { "label": "Este mai degraba un singur bloc curat" },
+				"some": { "label": "O data sau de doua ori" },
+				"many": { "label": "De trei ori sau mai mult" },
+				"broken": { "label": "In majoritatea noptilor se simte pur si simplu fragmentat" }
+			},
+			"ageRange": {
+				"under_30": { "label": "Sub 30 de ani" },
+				"30_39": { "label": "30-39 de ani" },
+				"40_49": { "label": "40-49 de ani" },
+				"50_59": { "label": "50-59 de ani" },
+				"60_plus": { "label": "60 de ani sau peste" }
+			},
+			"sex": {
+				"female": { "label": "Feminin" },
+				"male": { "label": "Masculin" },
+				"other": { "label": "Intersex sau alta variatie" },
+				"prefer_not": { "label": "Prefer sa nu spun" }
+			},
+			"reproductiveStage": {
+				"cycling": { "label": "Ani cu ciclu regulat" },
+				"pregnant_postpartum": { "label": "Sarcina sau postpartum" },
+				"peri_menopause": { "label": "Perimenopauza sau tranzitie spre menopauza" },
+				"post_menopause": { "label": "Postmenopauza" },
+				"not_sure": { "label": "Nu sunt sigura" }
+			},
+			"menopauseShift": {
+				"clear": { "label": "Da, somnul s-a schimbat clar odata cu ciclurile neregulate, bufeurile sau menopauza" },
+				"possible": { "label": "Poate, momentul se suprapune dar nu sunt pe deplin sigura" },
+				"unclear": { "label": "Nu vad o legatura clara" }
+			},
+			"bodyContext": {
+				"central_weight": { "label": "Port multa greutate in jurul abdomenului sau gatului", "description": "Conteaza fiindca poate schimba riscul respirator din timpul somnului." },
+				"high_bp": { "label": "Tensiune arteriala mare", "description": "Hipertensiune cunoscuta sau valori mari repetate." },
+				"diabetes": { "label": "Prediabet sau diabet", "description": "Instabilitatea glicemiei poate schimba a doua jumatate a noptii." },
+				"thyroid": { "label": "Problema tiroidiana cunoscuta", "description": "Tiroida prea lenta sau prea activa poate schimba somnul si energia." },
+				"low_iron": { "label": "Istoric de fier sau feritina scazuta", "description": "Mai ales relevant daca picioarele sunt nelinistite noaptea." },
+				"none": { "label": "Nimic din astea nu iese in fata", "description": "Niciun indiciu corporal clar din aceasta lista.", "exclusive": true }
+			},
+			"eveningHabits": {
+				"phone": { "label": "Scroll pe telefon aproape de culcare", "description": "Mai ales cand se prelungeste mai mult decat imi propun." },
+				"work": { "label": "Laptop, munca sau mod de planificare seara", "description": "Creierul meu este inca in mod de productie cand ma astept sa doarma." },
+				"stimulating": { "label": "Continut foarte captivant", "description": "Stiri, reels, gaming, suspans, certuri sau continut emotional activant." },
+				"caffeine": { "label": "Cofeina dupa pranz", "description": "Cafea, ceai, cola, matcha, energizante sau pre-workout." },
+				"alcohol": { "label": "Alcool seara", "description": "Ma poate molesi, dar a doua jumatate a noptii plateste nota." },
+				"late_meal": { "label": "Cina tarzie sau grea", "description": "Corpul inca proceseaza mancarea cand ma bag in pat." },
+				"nicotine": { "label": "Nicotina mai tarziu in zi", "description": "Fumat, vapat, pouches sau alta nicotina aproape de culcare." },
+				"none": { "label": "Nimic din astea nu iese in fata", "description": "Serile mele sunt, in general, destul de calme.", "exclusive": true }
+			},
+			"roomFactors": {
+				"light": { "label": "Camera nu este cu adevarat intunecata", "description": "Lumina de afara, LED-uri, lumina de pe hol sau zorii patrund in camera." },
+				"noise": { "label": "Zgomotul intra in noapte", "description": "Trafic, vecini, caini, tevi sau zgomote din casa." },
+				"temperature": { "label": "Camera este prea calda sau prea rece", "description": "Observ caldura, frig sau schimbari dese de patura." },
+				"bed": { "label": "Patul in sine nu ma ajuta", "description": "Saltea, perna, rigiditate sau disconfort." },
+				"partner": { "label": "Partenerul imi rupe noaptea", "description": "Sforait, miscare, alarme sau program foarte diferit." },
+				"pets": { "label": "Animalele ma trezesc sau ma tin in alerta", "description": "Miscare, zgomot, zgariat sau cer atentie in timpul noptii." },
+				"none": { "label": "Camera in sine pare ok", "description": "Problema pare mai mare decat setup-ul fizic.", "exclusive": true }
+			},
+			"morningLight": {
+				"strong": { "label": "In majoritatea zilelor primesc repede lumina naturala afara" },
+				"some": { "label": "Uneori da, dar nu constant" },
+				"low": { "label": "De obicei foarte putina" }
+			},
+			"scheduleRegularity": {
+				"steady": { "label": "Destul de regulat" },
+				"mixed": { "label": "Derapeaza cu una-doua ore" },
+				"chaotic": { "label": "Se schimba mult de-a lungul saptamanii" }
+			},
+			"bodySignals": {
+				"snore": { "label": "Sforait puternic", "description": "Destul de puternic incat altcineva sa il observe." },
+				"gasp": { "label": "Gafaieli, sufocare sau pauze observate", "description": "Pare ca si caile respiratorii intra in poveste." },
+				"drymouth": { "label": "Gura uscata sau durere de cap dimineata", "description": "Mai ales daca se estompeaza pe parcursul diminetii." },
+				"reflux": { "label": "Arsuri, reflux sau digestie grea", "description": "Pozitia culcat pare sa agraveze pieptul, gatul sau stomacul." },
+				"pain": { "label": "Durere sau disconfort fizic", "description": "Spate, gat, articulatii, maxilar, crampe sau alt disconfort care ma trezeste." },
+				"legs": { "label": "Picioare nelinistite sau impuls de a le misca", "description": "Statul nemiscat in pat face picioarele greu de suportat sau ciudate." },
+				"heat": { "label": "Transpiratii nocturne sau valuri de caldura", "description": "Ma trezesc fierbinte, inrosit sau leoarca." },
+				"urinate": { "label": "Ma ridic sa urinez", "description": "Drumurile la baie fac parte din tiparul trezirilor." },
+				"surge": { "label": "Ma trezesc cu foame, tremur sau inima accelerata", "description": "Pare ca organismul a tras o alarma in mijlocul noptii." },
+				"congestion": { "label": "Congestie sau respiratie nazala blocata", "description": "Ma simt infundat, respir pe gura sau nu simt fluxul de aer liber." },
+				"dreams": { "label": "Imi pun fizic visele in actiune", "description": "Vorbit, strigat, lovit sau agitat in timpul viselor." },
+				"none": { "label": "Nimic din astea nu se potriveste cu adevarat", "description": "Nu observ un semnal corporal puternic.", "exclusive": true }
+			},
+			"restlessRelief": {
+				"yes": { "label": "Da, miscarea ajuta clar" },
+				"sometimes": { "label": "Putin, dar nu foarte clar" },
+				"no": { "label": "Nu, miscarea nu schimba prea mult" }
+			},
+			"mindPatterns": {
+				"racing": { "label": "Gandurile incep sa alerge", "description": "Planific, reiau, rezolv, anticipez." },
+				"replay": { "label": "Reiau conversatii sau emotii nerezolvate", "description": "Ziua s-a terminat tehnic, dar nu si mental." },
+				"dread": { "label": "Ora de culcare a devenit incarcata", "description": "O parte din mine gandeste: iar incepe." },
+				"elsewhere": { "label": "Adorm mai usor in alta parte", "description": "Canapea, hotel sau alt pat se simt adesea mai usoare." },
+				"clock": { "label": "Ma uit la ceas si fac calcule", "description": "In loc sa ma scufund in somn, urmaresc cat timp a ramas." },
+				"body_alert": { "label": "Corpul ramane incordat", "description": "Maxilarul, pieptul, umerii, burta sau respiratia raman in garda." },
+				"avoidance": { "label": "Stau pe telefon ca sa aman momentul de a incerca sa dorm", "description": "Ecranul este si o strategie de amanare." },
+				"none": { "label": "Nimic din astea nu pare central", "description": "Problema nu pare mai ales mentala sau emotionala.", "exclusive": true }
+			},
+			"safety": {
+				"safe": { "label": "In mare, asezat si in siguranta" },
+				"mixed": { "label": "Nu chiar complet asezat" },
+				"guarded": { "label": "Sistemul meu ramane in garda" }
+			},
+			"morningState": {
+				"clear": { "label": "Calm, doar nerefacute suficient" },
+				"wired": { "label": "Obosit, dar deja tensionat sau supraactivat" },
+				"foggy": { "label": "Incetosat, greu si insuficient pornit" }
+			},
+			"lifeChanges": {
+				"grief_loss": { "label": "Pierdere sau doliu", "description": "Un deces, o ruptura profunda sau alta pierdere mare." },
+				"separation_divorce": { "label": "Separare sau divort", "description": "O despartire recenta sau o relatie aflata sub tensiune mare." },
+				"caregiving": { "label": "Povara de ingrijire", "description": "Ai grija de un copil, parinte, partener sau o persoana bolnava." },
+				"burnout": { "label": "Burnout sau supraincarcare prelungita", "description": "Sistemul se simte prea intins de ceva vreme." },
+				"job_or_money": { "label": "Presiune legata de job sau bani", "description": "Pierderea jobului, instabilitate, datorii sau presiune financiara sustinuta." },
+				"retirement": { "label": "Pensionare recenta", "description": "Structura zilei s-a schimbat mai mult decat te asteptai." },
+				"move_instability": { "label": "Mutare sau instabilitate de viata", "description": "Relocare, locuire temporara sau o perioada fara prea mult teren sub picioare." },
+				"family_illness": { "label": "Boala in familie", "description": "Ingrijorare, monitorizare sau tensiune emotionala legata de sanatatea altcuiva." },
+				"none": { "label": "Nimic din astea nu se potriveste clar", "description": "Problema de somn nu a inceput limpede in jurul unui eveniment de viata.", "exclusive": true }
+			}
+		}
+	},
+	"results": {
+		"patterns": {
+			"onset": {
+				"title": "Greu de decuplat",
+				"body": "Cel mai clar tipar aici este o noapte care se decelereaza greu. Pari suficient de obosit, dar trecerea din modul zilei in modul somn ramane aspra."
+			},
+			"maintenance": {
+				"title": "Somn care continua sa se rupa",
+				"body": "Raspunsurile tale se potrivesc unui somn care incepe, dar nu ramane stabil. Ceva trage creierul si corpul inapoi spre un somn mai superficial."
+			},
+			"early": {
+				"title": "Trezire prea devreme",
+				"body": "Noaptea ta pare sa se termine inainte ca organismul sa fi avut suficient. Asta inseamna adesea ca timingul, chimia stresului sau alt factor imping starea de veghe prea devreme."
+			},
+			"unrefreshing": {
+				"title": "Somn fara destula refacere",
+				"body": "Poate ca petreci timp dormind, dar calitatea acelui somn nu se aseaza. De multe ori asta inseamna ca noaptea este fragmentata sau tinuta prea la suprafata."
+			},
+			"rhythm": {
+				"title": "Ritm in dezacord",
+				"body": "Semnalul cel mai puternic este o problema de timing. Ceasul tau biologic si viata ta reala nu trag in aceeasi directie, iar asta creeaza frictiune la ambele capete ale noptii."
+			}
+		},
+		"drivers": {
+			"rhythm": {
+				"title": "Ritm",
+				"summary": "Semnalele tale de timing par mai degraba estompate decat clare."
+			},
+			"environment": {
+				"title": "Mediu",
+				"summary": "Camera poate sa te impinga discret spre un somn mai superficial."
+			},
+			"body": {
+				"title": "Corp",
+				"summary": "Corpul tau ofera indicii concrete ca asta nu este doar o problema de igiena a somnului."
+			},
+			"nervous": {
+				"title": "Sistem nervos",
+				"summary": "Sistemul tau pare inca prea activ noaptea ca sa lase complet garda jos."
+			}
+		},
+		"evidence": {
+			"screens": "ecrane tarzii si stimulante",
+			"caffeine": "cofeina prea aproape de noapte",
+			"late_meal": "mancare sau alcool prea aproape de culcare",
+			"irregular": "un program de somn inconsecvent",
+			"low_light": "ancore slabe de lumina dimineata",
+			"light_room": "lumina care intra in camera",
+			"noise_room": "zgomot care sparge linistea",
+			"temp_room": "temperatura care incurca",
+			"bed_room": "un setup al patului care nu e cu adevarat restaurator",
+			"partner_room": "miscarea sau sforaitul partenerului",
+			"pets_room": "animale care mentin noaptea activa",
+			"breathing": "semnale de alarma legate de respiratie",
+			"reflux": "reflux sau digestie grea dupa ce te intinzi",
+			"pain": "durere sau disconfort corporal",
+			"legs": "disconfort de tip picioare nelinistite",
+			"heat": "valuri de caldura sau transpiratii nocturne",
+			"urinate": "drumuri la baie care sparg noaptea",
+			"surge": "foame nocturna, tremur sau puseuri de adrenalina",
+			"congestion": "flux nazal blocat",
+			"racing": "o minte care ramane in miscare",
+			"replay": "procesare emotionala neterminata",
+			"dread": "teama de ora de culcare",
+			"elsewhere": "faptul ca somnul pare mai usor oriunde, numai nu in patul tau",
+			"clock": "uitat la ceas si calcule despre somn",
+			"body_alert": "un corp care ramane incordat",
+			"avoidance": "folosirea telefonului ca sa amani incercarea de a dormi",
+			"safety": "un sistem care nu se simte complet asezat noaptea"
+		},
+		"actions": {
+			"sleep_study": {
+				"title": "Exclude mai intai o problema respiratorie in somn",
+				"body": "Sforaitul, gafaitul, pauzele observate, gura uscata, durerile de cap matinale si somnolenta mare din timpul zilei trimit spre o problema de cai respiratorii. Daca asta este in joc, nicio igiena perfecta a somnului nu rezolva radacina."
+			},
+			"wake_anchor": {
+				"title": "Stabilizeaza ancora diminetii",
+				"body": "Alege o singura ora de trezire si protejeaz-o doua saptamani, chiar si dupa o noapte proasta. Apoi cauta lumina naturala reala afara in prima ora. Este cel mai clar mod de a da sistemului circadian un semnal puternic."
+			},
+			"screen_runway": {
+				"title": "Creeaza o pista reala inainte de somn",
+				"body": "Lasa 60-90 de minute fara munca, fara reels si fara continut foarte activant. Nu e teatru de disciplina. E timp oferit creierului ca sa inceteze sa vaneze stimulare."
+			},
+			"stimulus_control": {
+				"title": "Invata din nou patul sa insemne somn",
+				"body": "Daca esti somnoros pe canapea, dar alert in pat, trateaza asta ca pe o conditionare, nu ca pe un esec. Intra in pat doar cand somnolenta e reala, iar daca ramai treaz o vreme, ridica-te, tine lumina joasa, fa ceva plictisitor si intoarce-te doar cand revine somnolenta."
+			},
+			"room_reset": {
+				"title": "Fa camera plictisitoare pentru creier",
+				"body": "Mai intunecata, mai racoroasa, mai linistita si cu mai putine intreruperi functioneaza surprinzator de des. Draperii blackout sau masca, dopuri sau zgomot constant, lenjerie mai racoroasa si reducerea intreruperilor de la partener sau animale pot schimba repede o noapte."
+			},
+			"early_dinner": {
+				"title": "Ofera corpului o a doua jumatate de noapte mai linistita",
+				"body": "Daca apar reflux, caldura sau puseuri de tip adrenalina, muta cina mai devreme si fa-o mai usoara, iar cu alcoolul aproape de culcare fii atent. Multi adorm cu el, apoi platesc dupa miezul noptii."
+			},
+			"pain_review": {
+				"title": "Abordeaza direct trezirile mecanice",
+				"body": "Cand durerea, drumurile la baie sau disconfortul constant te trezesc, sfaturile generale pentru somn dezamagesc de obicei. Cauzele acestea cer abordare directa: controlul durerii, momentul lichidelor, revizuirea medicatiei sau o discutie despre prostata ori vezica, daca se potriveste."
+			},
+			"restless_legs": {
+				"title": "Ia nelinistea din picioare ca pe un indiciu clinic real",
+				"body": "Impulsul de a misca picioarele in repaus, mai ales daca mersul ajuta, este un tipar recognoscibil. Se leaga des de statusul fierului si merita evaluat corect, nu compensat prin mai multa vointa."
+			},
+			"safety_offload": {
+				"title": "Construieste o rampa de iesire repetabila pentru sistemul nervos",
+				"body": "Daca organismul ramane in garda noaptea, tine rutina de seara fizica si simpla: lumina joasa, respiratie mai lenta, relaxarea maxilarului si abdomenului si un semnal repetabil care spune sistemului ca ziua s-a incheiat."
+			},
+			"specialist": {
+				"title": "Verifica comportamentul neobisnuit din somn",
+				"body": "Punerea in act a viselor nu este ceva de ignorat. Merita discutat cu un specialist in somn sau un neurolog, chiar daca alte parti ale tabloului se imbunatatesc."
+			}
+		},
+		"flags": {
+			"apnea": {
+				"title": "O problema respiratorie in somn este plauzibila",
+				"description": "Raspunsurile tale contin mai multe indicii clasice pentru o problema de cai respiratorii in somn."
+			},
+			"restless": {
+				"title": "Disconfortul din picioare pare clinic relevant",
+				"description": "Acest tipar este frecvent, tratabil si merita verificat corect."
+			},
+			"parasomnia": {
+				"title": "Punerea in act a viselor merita urmarire reala",
+				"description": "Vorbitul, strigatul, lovitul sau agitatia in timpul viselor nu ar trebui trecute cu vederea ca simplu somn prost."
+			}
+		},
+		"copy": {
+			"mixed": "Un fir secundar este {pattern}.",
+			"durationImpact": "Asta dureaza de {duration}, iar efectul asupra zilei urmatoare pare {impact}.",
+			"feeding": "Presiunile cele mai puternice par sa fie {driver1} si {driver2}. Pe scurt, vad {evidence}. Factorii astia tind sa se amplifice reciproc, nu sa actioneze separat.",
+			"feedingSingle": "Presiunea cea mai puternica pare sa fie {driver1}. Pe scurt, vad {evidence}.",
+			"bodyNote": "Mai sunt si suficiente indicii corporale aici incat nu as reduce totul la simpla vointa sau disciplina de seara.",
+			"suggestIntro": "Nu as incerca sa schimbi totul deodata. Ordinea conteaza, pentru ca somnul se misca cel mai repede cand este abordat mai intai blocajul cel mai mare.",
+			"honestRhythm": "Munca pe ritm este simpla, dar nu instantanee. Lumina de dimineata si o ora stabila de trezire par adesea mecanice inainte sa para naturale. Da-i acestui reset macar 10-14 zile inainte sa-l judeci.",
+			"honestNervous": "Daca patul a devenit un loc in care incerci sa fortezi somnul, resetul poate parea ciudat la inceput. Prima saptamana poate fi dezordonata, nu pentru ca e gresit, ci pentru ca rupi o bucla invatata.",
+			"honestEnvironment": "Schimbarile de mediu nu sunt glamour, dar pot fi rapide. Daca incaperea face parte din problema, cateva ajustari simple pot imbunatati somnul in cateva nopti.",
+			"honestBody": "Somnul perturbat din cauze corporale este frustrant fiindca poti face multe lucruri bine si tot sa te simti blocat. Daca mecanismul este fizic, acolo trebuie intalnit corpul.",
+			"honestMedical": "Pasul cel mai important poate fi si cel mai putin spectaculos: evaluarea potrivita acolo unde apar semnalele de alarma. Asta nu face povestea somnului tau mai rea. O face mai rezolvabila.",
+			"honestLong": "Pentru ca problema dureaza deja de ceva vreme, gandeste-te mai degraba la tractiune decat la perfectiune peste noapte. Victoria nu este o noapte perfecta. Victoria este o tendinta mai curata."
+		},
+		"impact": {
+			"low": "destul de usor",
+			"moderate": "semnificativ",
+			"high": "puternic"
+		},
+		"conjunction": "si"
+	}
+}
